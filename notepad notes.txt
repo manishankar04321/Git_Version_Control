@@ -1,0 +1,3 @@
+Project Notes:
+- Git lab started
+- Initial setup completed
